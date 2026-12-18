@@ -1,9 +1,9 @@
-name = "kyunghee-si"
+name = "kyungheesi-website"
 compatibility_date = "2026-12-17"
 pages_build_output_dir = "."
 
 [[d1_databases]]
 binding = "DB"
 database_name = "kyunghee-si-consultations"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "56efef40-4205-44fe-a05c-c2783da4adb4"
 migrations_dir = "migrations"
