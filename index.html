@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174d36">
+<title>경희에스아이한의원 | 제휴 회원 혜택 안내</title>
+<style>
+:root{--g:#174d36;--g2:#2e704b;--pale:#edf3e7;--ink:#202c25;--muted:#68756d;--line:#e3e9df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5f6f2;color:var(--ink);font-family:"Noto Sans KR","Malgun Gothic",Arial,sans-serif;line-height:1.65}
+.wrap{max-width:1040px;margin:auto;background:white;box-shadow:0 8px 32px #1d382410}
+header{padding:16px 5.5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.logo{font-weight:900;color:var(--g);font-size:21px;letter-spacing:-1px}.logo small{display:block;font-size:9px;letter-spacing:1px;color:#718077}
+header span{font-size:12px;color:var(--g);border:1px solid #d6e3d5;padding:6px 12px;border-radius:30px}
+.hero{padding:44px 6% 38px;background:linear-gradient(120deg,#eaf1e4,#f9faf6);display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+.hero h1{font-size:clamp(29px,4.5vw,45px);line-height:1.28;letter-spacing:-1.7px;color:#173e2d;margin:0 0 14px}
+.hero p{margin:0;color:#526158;font-size:15px}.hero img{width:100%;height:250px;object-fit:cover;border-radius:4px}
+.metrics{display:flex;gap:22px;margin-top:22px;flex-wrap:wrap}.metrics b{display:block;color:var(--g);font-size:17px}.metrics span{font-size:12px;color:var(--muted)}
+section{padding:42px 6%}.heading{margin-bottom:22px}.heading .en{font-size:11px;font-weight:900;letter-spacing:1.4px;color:var(--g2)}h2{font-size:27px;line-height:1.3;letter-spacing:-1px;color:#1d402e;margin:4px 0 5px}.sub{margin:0;color:var(--muted);font-size:14px}
+.benefits{background:#fbfcf9}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px}.benefitbox{border:1px solid var(--line);border-radius:12px;padding:20px;background:white}.benefitbox h3{margin:0 0 10px;color:var(--g);font-size:18px}.benefitbox ul{padding-left:19px;margin:0;color:#536158;font-size:14px}.benefitbox li{margin:5px 0}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:18px}.service{border:1px solid #dfe7d9;border-radius:13px;overflow:hidden;background:#fff}.service .photo{height:125px;background:#eef3e9;overflow:hidden}.service .photo img{display:block;width:100%;height:100%;object-fit:cover}.service .body{padding:15px}.service h3{font-size:17px;margin:0 0 5px;color:#244a34}.service p{font-size:12px;color:var(--muted);margin:0;min-height:38px}.price{font-size:23px;font-weight:900;color:var(--g);margin-top:9px}.tag{display:inline-block;font-size:11px;font-weight:800;color:#285b3d;background:#e9f1e4;padding:3px 9px;border-radius:30px}
+.bundle{margin-top:14px;padding:18px 20px;border-radius:13px;background:#eaf1e3;display:flex;align-items:center;justify-content:space-between;gap:16px}.bundle h3{margin:0;color:#1e4a32;font-size:18px}.bundle p{margin:3px 0 0;font-size:12px;color:#607064}.bundle strong{white-space:nowrap;color:var(--g);font-size:28px}
+.smallnote{font-size:11px;color:#7a857d;margin:12px 0 0}
+.celebs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.celebs figure{margin:0}.celebs img{width:100%;height:180px;object-fit:cover;border-radius:8px;background:#eef1eb}.celebs figcaption{font-size:13px;font-weight:700;margin-top:7px}
+.stats{display:flex;gap:18px;flex-wrap:wrap;margin:18px 0}.stats div{background:#f4f7f0;border-radius:10px;padding:12px 18px;color:var(--g);font-weight:800}.stats small{display:block;font-size:11px;color:#718078;font-weight:500}
+.director{background:#f8faf6}.director-row{display:grid;grid-template-columns:220px 1fr;gap:25px;align-items:center}.director-row img{width:100%;border-radius:8px}.director-row h3{font-size:21px;margin:0 0 8px}.director-row p{font-size:14px;color:#5f6d63;margin:4px 0}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.proof article{border:1px solid var(--line);padding:13px;border-radius:10px}.proof img{width:100%;height:125px;object-fit:contain}.proof h3{font-size:15px;color:var(--g);margin:8px 0 2px}.proof p{font-size:12px;color:var(--muted);margin:0}
+.textsection{background:#fbfcf9}.textsection ol{padding-left:20px}.textsection li{margin:8px 0;font-size:14px}.wideimg{width:100%;max-height:300px;object-fit:cover;border-radius:8px;margin-top:18px}
+.contact{background:var(--g);color:#fff;text-align:center;padding:32px 6%}.contact h2{color:#fff}.contact p{color:#e2ece3;font-size:14px}.call{display:inline-block;background:white;color:var(--g);padding:10px 22px;border-radius:30px;text-decoration:none;font-weight:900}
+.application{background:#102952;color:#fff;text-align:left;padding:34px 24px 30px;border-radius:0;max-width:100%}
+.application h2{color:#fff;font-size:23px;margin:0 0 8px}.application .intro{color:#dce5f4;font-size:14px;margin:0 0 20px}
+.application label{display:block;color:#fff;font-weight:800;font-size:14px;margin:14px 0 7px}
+.application input[type=text],.application input[type=tel]{width:100%;height:54px;border:0;border-radius:12px;background:#fff;padding:0 14px;font-size:15px;color:#202c25;outline:none}
+.application input:focus{box-shadow:0 0 0 3px #f7d879}
+.agree{display:flex;align-items:flex-start;gap:9px;margin:18px 0 10px;color:#f2f5fb;font-size:13px}
+.agree input{width:19px;height:19px;flex:0 0 19px;margin:1px 0 0;accent-color:#f4cf70}
+.privacy{background:#203d6c;border-radius:10px;padding:12px 14px;color:#e3eaf6;font-size:12px}
+.privacy summary{cursor:pointer;font-weight:700}.privacy p{font-size:12px;color:#e3eaf6;line-height:1.7;margin:10px 0 0}
+.submit-consult{width:100%;border:0;border-radius:40px;background:linear-gradient(180deg,#ffe28b,#f2c95d);color:#19345b;font-weight:900;font-size:16px;padding:16px 18px;margin-top:18px;cursor:pointer}
+.submit-consult:disabled{opacity:.55;cursor:not-allowed}
+.form-help{font-size:11px;color:#dce5f4;margin:10px 0 0}
+
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}.visit h3{color:var(--g);margin:0 0 8px}.visit p{margin:3px 0;font-size:14px;color:#56645b}
+footer{text-align:center;padding:22px 12px;color:#7b857e;font-size:11px}
+@media(max-width:680px){header{padding:14px 5%}.hero{grid-template-columns:1fr;padding:34px 6%}.hero img{height:190px}.twocol,.service-grid,.director-row,.visit{grid-template-columns:1fr}.celebs{grid-template-columns:repeat(2,1fr)}.celebs img{height:150px}.proof{grid-template-columns:1fr}.bundle{align-items:flex-start;flex-direction:column}.director-row img{max-width:190px}.metrics{gap:15px}section{padding:34px 6%}}
+</style>
+</head>
+<body><div class="wrap">
+<header><div class="logo">경희SI한의원<small>KYUNGHEE SI KOREAN MEDICINE CLINIC</small></div><span>제휴 기관 회원 · 임직원 및 가족 전용</span></header>
+<div class="hero"><div><h1>오래 앉아 일하는 허리와 목,<br>원인부터 살펴드립니다</h1><p>강남역 7번 출구 경희에스아이한의원.<br>경희대 한의과대학 출신 대표원장이 처음부터 끝까지 직접 진료합니다.</p><div class="metrics"><div><b>16년</b><span>통증 진료 경력</span></div><div><b>15,000명</b><span>임상 경험</span></div><div><b>1:1</b><span>원장 직접 진료</span></div></div></div><img src="https://kyunghee-si.pages.dev/img/dr_office.jpg" alt="경희에스아이한의원 박성운 대표원장 진료실"></div>
+
+<section class="benefits"><div class="heading"><div class="en">PARTNERSHIP BENEFIT</div><h2>제휴 회원께 드리는 혜택</h2><p class="sub">처음 오실 때도, 다시 오실 때도 같은 혜택을 받으실 수 있습니다.</p></div>
+<div class="twocol"><div class="benefitbox"><h3>처음 오시는 분</h3><ul><li>체질진단 &amp; 스트레스 검사 무료</li><li>대표원장 1:1 통증 원인 상담 무료</li><li>비급여 진료 항목 50% 할인</li></ul></div><div class="benefitbox"><h3>다시 오시는 분</h3><ul><li>3·6·9·12개월 정기 통증 점검 무료</li><li>비급여 진료 항목 할인 계속 적용 (50% 할인)</li><li>가족 회원도 같은 혜택 적용</li></ul></div></div>
+
+<div class="heading" style="margin-top:30px"><div class="en">SPECIAL CARE PROGRAM</div><h2>피부 · 두피 · 척추 통합 케어</h2><p class="sub">세 가지 케어 프로그램으로 건강한 변화를 경험해 보세요.</p></div>
+<div class="service-grid">
+<article class="service"><div class="photo"><img src="assets/skin-care.jpg" alt="피부 또는 두피 케어 시술 사진"></div><div class="body"><span class="tag">피부 또는 두피</span><h3>피부 OR 두피 케어</h3><p>PDRN PL 약침을 활용한 피부·두피 케어 프로그램</p><div class="price">50,000원</div></div></article>
+<article class="service"><div class="photo"><img src="assets/sleep-care.jpg" alt="편안한 수면 케어 사진"></div><div class="body"><span class="tag">편안한 밤을 위한 케어</span><h3>수면 약침 + 우황감맥대조탕</h3><p>숙면을 도와주는 한방 처방과 약침 프로그램</p><div class="price">50,000원</div></div></article>
+<article class="service"><div class="photo"><img src="assets/spine-care.jpg" alt="척추 및 체형 교정 케어 사진"></div><div class="body"><span class="tag">체형 · 척추 케어</span><h3>척추 케어 (체형교정)</h3><p>추나·약침을 통한 통증 완화 및 바른 자세를 위한 맞춤 척추 케어</p><div class="price">50,000원</div></div></article>
+</div>
+<div class="bundle"><div><h3>피부 + 두피 + 척추 통합 케어</h3><p>세 가지 케어를 모두 경험할 수 있는 신규 고객 특별 패키지</p><span class="tag">정상가 150,000원</span></div><strong>100,000원</strong></div>
+<p class="smallnote">※ 프로그램은 진료 및 상담 후 개인 상태에 따라 적용 여부가 결정됩니다.</p>
+<p class="smallnote">혜택 기간: 2026년 12월 18일 ~ 2027년 3월 31일 (기간이 끝나면 연장 여부를 다시 안내드립니다)<br>대상: 제휴 기관 회원·임직원 및 가족 / 예약 시 "제휴 회원"이라고 말씀해 주세요.<br>건강보험 본인부담금은 할인 대상이 아닙니다.</p>
+</section>
+
+<section><div class="heading"><div class="en">RECOMMENDED BY MANY</div><h2>추천이 많은 한의원</h2><p class="sub">허재 님, 이지훈 님, 김지선 님, 김보연 님 등 스포츠 스타와 방송인이 직접 찾고, 다시 주변에 소개해 주는 한의원입니다. 소중한 가족에게 권하는 마음으로 진료합니다.</p></div>
+<div class="celebs">
+<figure><img src="https://kyunghee-si.pages.dev/img/star1.jpg" alt="전 농구 국가대표 허재 님과 대표원장"><figcaption>전 농구 국가대표 허재 님</figcaption></figure>
+<figure><img src="https://kyunghee-si.pages.dev/img/star2.jpg" alt="개그우먼 김지선 님과 대표원장"><figcaption>개그우먼 김지선 님</figcaption></figure>
+<figure><img src="https://kyunghee-si.pages.dev/img/star3.jpg" alt="배우 이지훈 님과 대표원장"><figcaption>배우 이지훈 님</figcaption></figure>
+<figure><img src="https://kyunghee-si.pages.dev/img/star4.jpg" alt="배우 김보연 님과 대표원장"><figcaption>배우 김보연 님</figcaption></figure>
+</div><div class="stats"><div>20명+<small>유명인이 추천한 병원</small></div><div>대부분<small>지인 소개로 내원</small></div></div>
+<div class="twocol"><div class="benefitbox"><b>스포츠 스타·방송인의 소개와 추천</b><p class="sub">연예인 골프단 주치의로 컨디션과 통증 관리를 맡고 있습니다.</p></div><div class="benefitbox"><b>전국에서 찾아오는 통증 치료</b><p class="sub">오래된 만성 통증, 다른 곳에서 잘 낫지 않던 통증으로 멀리서도 찾아오십니다.</p></div><div class="benefitbox"><b>다수 기관이 인정한 협력병원</b><p class="sub">삼성전자·삼성생명·방송연기자노동조합 등과 협력하고 있습니다.</p></div></div></section>
+
+<section class="director"><div class="heading"><div class="en">DIRECTOR</div><h2>16년간 통증 주치의로<br>함께해 온 대표원장</h2><p class="sub">진료 예약부터 치료 계획, 다음 방문 점검까지 대표원장이 직접 맡습니다. 같은 허리 통증도 원인이 모두 다르기 때문입니다.</p></div><div class="director-row"><img src="https://kyunghee-si.pages.dev/img/dr_portrait.jpg" alt="박성운 대표원장"><div><h3>경희에스아이한의원 대표원장 박성운</h3><p>경희대학교 한의과대학 졸업</p><p>서울시한의사협회 이사</p><p>SI의학회 학술연구이사</p><p>16년 경력, 15,000명 임상 경험</p></div></div></section>
+
+<section><div class="heading"><div class="en">TRUSTED PARTNERS</div><h2>기업과 단체가<br>믿고 찾는 한의원</h2><p class="sub">지인 소개로 오시는 분이 대부분인 한의원입니다. 한 번 인연이 된 분들이 가족과 동료를 다시 보내 주십니다.</p></div><div class="proof">
+<article><img src="https://kyunghee-si.pages.dev/img/insurance.jpg" alt="삼성생명 DB손해보험 로고"><h3>삼성생명·DB손해보험 협력병원</h3><p>삼성전자·방송연기자노동조합과도 협력하고 있습니다.</p></article>
+<article><img src="https://kyunghee-si.pages.dev/img/golf.jpg" alt="굿데이 연예인 골프단 지정병원 현판"><h3>연예인 골프단 지정병원</h3><p>스포츠 스타·방송인의 컨디션과 통증 관리를 맡고 있습니다.</p></article>
+<article><img src="https://kyunghee-si.pages.dev/img/lecture.jpg" alt="한의사 대상 통증 치료 강의"><h3>한의사들에게 통증 치료를 가르치는 원장</h3><p>통증 전문 학술대회에서 개원 한의사들을 대상으로 급성·만성 통증 치료를 강의해 왔습니다.</p></article>
+</div></section>
+
+<section class="textsection"><div class="heading"><div class="en">CARE PRINCIPLE</div><h2>똑같은 통증은<br>한 명도 없습니다</h2><p class="sub">같은 치료를 반복하다 통증이 오래가는 경우가 있습니다. 그래서 진단부터 세 가지 원칙을 지킵니다.</p></div><ol><li><b>통증 유형 진단</b> — 급성인지, 만성인지, 일시적인지부터 나눕니다.</li><li><b>통증 체크리스트</b> — 자세·생활습관·움직임을 항목별로 확인합니다.</li><li><b>통증 원인 분석</b> — 아픈 곳이 아니라 아프게 만든 원인을 찾습니다.</li></ol><img class="wideimg" src="https://kyunghee-si.pages.dev/img/chuna.jpg" alt="대표원장 추나 치료"><p class="sub">추나·침·약침·한약 치료를 상태에 맞게 조합하고, 통증이 줄어든 뒤에는 다시 아프지 않도록 유지 관리까지 함께 계획합니다.</p></section>
+
+<section><div class="heading"><div class="en">WHO WE HELP</div><h2>수술보다는 비수술,<br>비수술보다는 예방</h2><p class="sub">작을 때 발견해 빨리 회복하도록, 정기 점검으로 곁에 있겠습니다.</p></div><h3 style="color:#244a34">이런 분께 권합니다</h3><ul><li>오래 앉아 있으면 허리가 뻐근하고 다리가 저린 분</li><li>컴퓨터·스마트폰을 쓰고 나면 목과 어깨가 뭉치는 분</li><li>장시간 운전 후 허리가 굳는 느낌이 드는 분</li><li>자세가 구부정하고 골반 균형이 신경 쓰이는 분</li><li>병원을 다녀도 통증이 자꾸 다시 오는 분</li></ul></section>
+
+<section style="padding:0 6% 42px">
+<div class="application">
+<h2>제휴 혜택 상담 신청</h2>
+<p class="intro">이름과 연락처를 남겨 주시면 병원에서 확인 후 연락드립니다.</p>
+<form id="partnerInquiry" novalidate>
+<label for="applicantName">이름</label>
+<input id="applicantName" name="name" type="text" autocomplete="name" required>
+<label for="applicantPhone">휴대폰 번호</label>
+<input id="applicantPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required>
+<label for="partnerName">제휴사(협회·회사) 이름</label>
+<input id="partnerName" name="partner" type="text" required>
+<div class="agree"><input id="privacyAgree" name="privacyAgree" type="checkbox" required><label for="privacyAgree" style="margin:0;font-weight:600">개인정보 수집·이용에 동의합니다. (필수)</label></div>
+<details class="privacy"><summary>개인정보 수집·이용 안내</summary><p>수집 항목: 이름, 휴대폰 번호, 제휴사 이름<br>이용 목적: 제휴 혜택 상담 및 예약 안내 연락<br>보유 기간: 상담 신청일로부터 1년 (기간이 지나면 지체 없이 파기)<br>동의를 거부하실 수 있으며, 거부하시면 온라인 상담 신청은 어렵습니다. (전화 상담은 가능합니다.)</p></details>
+<button class="submit-consult" type="submit">상담 신청하기</button>
+<p class="form-help" id="formStatus" role="status" aria-live="polite">※ 신청하신 내용은 한의원 상담 담당자가 확인 후 연락드립니다.</p>
+</form>
+</div>
+</section>
+<section class="contact"><h2>전화로 바로 상담하기</h2><p>온라인 신청 대신 전화로도 문의하실 수 있습니다.</p><a class="call" href="tel:025175975">전화 상담 02-517-5975</a></section>
+<script>
+document.getElementById('partnerInquiry').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const button = form.querySelector('.submit-consult');
+  const status = document.getElementById('formStatus');
+  if (!form.reportValidity()) return;
+  if (!document.getElementById('privacyAgree').checked) {
+    alert('개인정보 수집·이용에 동의해 주세요.');
+    return;
+  }
+  const payload = {
+    name: form.elements.name.value.trim(),
+    phone: form.elements.phone.value.trim(),
+    partner: form.elements.partner.value.trim(),
+    consent: form.elements.privacyAgree.checked
+  };
+  button.disabled = true;
+  button.textContent = '신청 접수 중...';
+  status.textContent = '신청 내용을 안전하게 전송하고 있습니다.';
+  try {
+    const response = await fetch('/api/consultations', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(payload)
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.error || '신청 접수에 실패했습니다.');
+    form.reset();
+    status.textContent = '상담 신청이 접수되었습니다. 한의원에서 확인 후 연락드리겠습니다.';
+    alert('상담 신청이 정상적으로 접수되었습니다. 감사합니다.');
+  } catch (err) {
+    status.textContent = '접수 중 오류가 발생했습니다. 잠시 후 다시 시도하거나 02-517-5975로 전화해 주세요.';
+    alert('신청을 접수하지 못했습니다. 잠시 후 다시 시도하거나 02-517-5975로 전화해 주세요.');
+  } finally {
+    button.disabled = false;
+    button.textContent = '상담 신청하기';
+  }
+});
+</script>
+<section><div class="heading"><div class="en">VISIT US</div><h2>진료시간 · 오시는 길</h2></div><div class="visit"><div><h3>진료시간</h3><p>평일　09:30 ~ 19:00</p><p>화·목 야간　~ 20:00</p><p>토요일　09:30 ~ 14:00</p></div><div><h3>주소 및 문의</h3><p>서울 서초구 강남대로 381</p><p>두산베어스텔 301호 (강남역 7번 출구)</p><p>전화　02-517-5975</p><p><a href="https://map.naver.com/v5/search/서울특별시%20서초구%20강남대로%20381">지도 보기 ↗</a></p></div></div></section>
+<footer>치료 결과와 경과는 개인에 따라 다를 수 있으며, 부작용이 생길 수 있으므로 진료 전 충분히 상담하시기 바랍니다.<br>경희에스아이한의원 · 대표원장 박성운 · 서울 서초구 강남대로 381 두산베어스텔 301호 · 02-517-5975</footer>
+</div></body></html>
